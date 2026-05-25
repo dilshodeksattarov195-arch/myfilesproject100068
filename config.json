@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "metricsuender",
+        "uuid": 148988,
+        "checksum": "immbh8"
+    },
+    "settings": {
+        "retries": 1,
+        "enabled": true,
+        "mode": "production"
+    }
+}
